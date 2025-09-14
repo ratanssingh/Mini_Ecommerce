@@ -1,0 +1,77 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic T-Shirt",
+      "price": 499,
+      "image": "/images/tshirt.jpg",
+      "category": "Clothing",
+      "rating": 4.2
+    },
+    {
+      "id": 2,
+      "name": "Running Sneakers",
+      "price": 2999,
+      "image": "/images/sneakers.jpg",
+      "category": "Footwear",
+      "rating": 4.5
+    },
+    {
+      "id": 3,
+      "name": "Denim Jacket",
+      "price": 1999,
+      "image": "/images/jacket.jpg",
+      "category": "Clothing",
+      "rating": 4.4
+    },
+    {
+      "id": 4,
+      "name": "Baseball Cap",
+      "price": 299,
+      "image": "/images/cap.jpg",
+      "category": "Accessories",
+      "rating": 4
+    },
+    {
+      "id": 5,
+      "name": "Casual Loafers",
+      "price": 2499,
+      "image": "/images/loafers.jpg",
+      "category": "Footwear",
+      "rating": 4.3
+    },
+    {
+      "id": 6,
+      "name": "Sports Watch",
+      "price": 3499,
+      "image": "/images/watch.jpg",
+      "category": "Accessories",
+      "rating": 4.6
+    },
+    {
+      "id": 7,
+      "name": "Hoodie",
+      "price": 999,
+      "image": "/images/hoodie.jpg",
+      "category": "Clothing",
+      "rating": 4.5
+    },
+    {
+      "id": 8,
+      "name": "Sunglasses",
+      "price": 799,
+      "image": "/images/sunglasses.jpg",
+      "category": "Accessories",
+      "rating": 4.1
+    }
+  ],
+  "cart": [
+    {
+      "id": "df74",
+      "productId": 1,
+      "quantity": 1,
+      "price": 499,
+      "name": "Classic T-Shirt"
+    }
+  ]
+}
